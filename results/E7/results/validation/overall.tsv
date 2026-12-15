@@ -1,0 +1,2 @@
+split	records	sequences	groups	det_accuracy	mcd_accuracy	det_confidence	mcd_confidence	predictive_entropy	variance_pvp	mcd_low_confidence
+validation	12297	9658	3573	0.764983329267301	0.7650646499146133	0.9462785907292682	0.9459575774891862	0.12477703069741314	0.0002012618307595279	0.09994307554688135

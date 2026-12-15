@@ -1,0 +1,40 @@
+{
+  "directed_hits": 0,
+  "eligible_unique_sequences": 64393,
+  "final_round": 3,
+  "limitation": "MMseqs2 heuristic search; no qualifying hits detected, not mathematical proof of no homologs; E-value and candidate cap apply.",
+  "max_class_deviation_pp": 0.169,
+  "searches": [
+    {
+      "directed_hits": 0,
+      "query_split": "train",
+      "target_split": "validation"
+    },
+    {
+      "directed_hits": 0,
+      "query_split": "train",
+      "target_split": "test"
+    },
+    {
+      "directed_hits": 0,
+      "query_split": "validation",
+      "target_split": "train"
+    },
+    {
+      "directed_hits": 0,
+      "query_split": "validation",
+      "target_split": "test"
+    },
+    {
+      "directed_hits": 0,
+      "query_split": "test",
+      "target_split": "train"
+    },
+    {
+      "directed_hits": 0,
+      "query_split": "test",
+      "target_split": "validation"
+    }
+  ],
+  "status": "PASS"
+}

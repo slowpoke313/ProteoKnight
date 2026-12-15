@@ -1,0 +1,172 @@
+{
+  "ProteoKnight-main/Dataset_Creation/DatasetBuilder.py": {
+    "archive": "ProteoKnight-main.zip",
+    "member": "ProteoKnight-main/Dataset_Creation/DatasetBuilder.py",
+    "sha256": "707e81db68fae18e58147eaa62073face909c11e479879e5cf46646ba11879c6"
+  },
+  "ProteoKnight-main/Dataset_Creation/README.md": {
+    "archive": "ProteoKnight-main.zip",
+    "member": "ProteoKnight-main/Dataset_Creation/README.md",
+    "sha256": "e0815c4abcccbef076e4b08fa39d7cadbc63ffb96b29a058e692060514cf7ea3"
+  },
+  "ProteoKnight-main/Dataset_Creation/SequenceEncoder.py": {
+    "archive": "ProteoKnight-main.zip",
+    "member": "ProteoKnight-main/Dataset_Creation/SequenceEncoder.py",
+    "sha256": "4f14cc911292debb7f3d292f7bee0998e195a852a0fedd05d9a2cf3b9f95152e"
+  },
+  "ProteoKnight-main/Dataset_Creation/requirements.txt": {
+    "archive": "ProteoKnight-main.zip",
+    "member": "ProteoKnight-main/Dataset_Creation/requirements.txt",
+    "sha256": "d825dfd9c81f4fdb129a606ddd49073009e6a46b7111f0c2ee0f00fb7e17c4c7"
+  },
+  "ProteoKnight-main/README.original.md": {
+    "archive": "ProteoKnight-main.zip",
+    "member": "ProteoKnight-main/README.md",
+    "sha256": "547a430285c9aa1cc2b046cf664d0d78630bcb4017f295340c8fb4e60418f4ff"
+  },
+  "ProteoKnight-main/Train-Test_Models/README.md": {
+    "archive": "ProteoKnight-main.zip",
+    "member": "ProteoKnight-main/Train-Test_Models/README.md",
+    "sha256": "12c8872a82ef79adf4831975927a03a8e78320572ce42b537917b527ef80a9e2"
+  },
+  "ProteoKnight-main/Train-Test_Models/data_setup.py": {
+    "archive": "ProteoKnight-main.zip",
+    "member": "ProteoKnight-main/Train-Test_Models/data_setup.py",
+    "sha256": "d3a15f90b71e6a3e77c09684963dad156d1e5de7ce7af0adc09013ec6830a8cf"
+  },
+  "ProteoKnight-main/Train-Test_Models/engine.py": {
+    "archive": "ProteoKnight-main.zip",
+    "member": "ProteoKnight-main/Train-Test_Models/engine.py",
+    "sha256": "f41109aedfeaf9dd8e4e4e2c77da9c41d4620d54210489b91cc0cc0fd7cc4b05"
+  },
+  "ProteoKnight-main/Train-Test_Models/requirements.txt": {
+    "archive": "ProteoKnight-main.zip",
+    "member": "ProteoKnight-main/Train-Test_Models/requirements.txt",
+    "sha256": "9c4b95b5df1901fff6481677283c43fe40b7956fa83757643ed212b160692216"
+  },
+  "ProteoKnight-main/Train-Test_Models/utils.py": {
+    "archive": "ProteoKnight-main.zip",
+    "member": "ProteoKnight-main/Train-Test_Models/utils.py",
+    "sha256": "5fa6a903c0b1804ba65dca84fed74f723f3cb63c0ee110fe60251a195c804ab8"
+  },
+  "ProteoKnight-main/Uncertainty_Analysis/README.md": {
+    "archive": "ProteoKnight-main.zip",
+    "member": "ProteoKnight-main/Uncertainty_Analysis/README.md",
+    "sha256": "744b0f47a669f93b100dfa565df6d4130f5be591cfcd8891f13b31d9027440b9"
+  },
+  "ProteoKnight-main/fasta_datasets/README.md": {
+    "archive": "ProteoKnight-main.zip",
+    "member": "ProteoKnight-main/fasta_datasets/README.md",
+    "sha256": "2b48adbc6f86cc1e40dad1aa11e9549429ac861bef4d19a3c1e6f8df8474f8fd"
+  },
+  "ProteoKnight-main/images/seq_to_image.png": {
+    "archive": "ProteoKnight-main.zip",
+    "member": "ProteoKnight-main/images/seq_to_image.png",
+    "sha256": "90068a20b27fd6697a2b7584e750964e413ed9d075de85999eacedf4529290ee"
+  },
+  "ProteoKnight_E2/e2.py": {
+    "archive": "E2_results_v1.zip",
+    "member": "ProteoKnight_E2/e2.py",
+    "sha256": "16cf4496107ec996670194d79295b52fa37c6f843b1b7465a38744a86efd0c46"
+  },
+  "ProteoKnight_E2/README.md": {
+    "archive": "E2_results_v1.zip",
+    "member": "ProteoKnight_E2/README.md",
+    "sha256": "5146240062265efdfbf7e66d5b75fd26a604512835868e9dd1dce69bde003707"
+  },
+  "ProteoKnight_E2/fcgr.R": {
+    "archive": "E2_results_v1.zip",
+    "member": "ProteoKnight_E2/fcgr.R",
+    "sha256": "2a9ea42a5bdeea17bfc6e624f379ff6e3cf623a9147cfe37a9ecf4983d97e26e"
+  },
+  "ProteoKnight_E2/requirements.txt": {
+    "archive": "E2_results_v1.zip",
+    "member": "ProteoKnight_E2/requirements.txt",
+    "sha256": "27faf0268ab94e18ca7c1cc1a3970bcdcbe79c7dd7f1def91a02aa30a3a9e64b"
+  },
+  "ProteoKnight_E3/e3.py": {
+    "archive": "e5_preflight_v1.zip",
+    "member": "ProteoKnight_E3/e3.py",
+    "sha256": "05668c0f40ee525542682926894da24097d7b10ab1e5ec57f9e40e944919105d"
+  },
+  "ProteoKnight_E3/e2_encoders.py": {
+    "archive": "e5_preflight_v1.zip",
+    "member": "ProteoKnight_E3/e2_encoders.py",
+    "sha256": "16cf4496107ec996670194d79295b52fa37c6f843b1b7465a38744a86efd0c46"
+  },
+  "ProteoKnight_E3/fcgr.R": {
+    "archive": "e5_preflight_v1.zip",
+    "member": "ProteoKnight_E3/fcgr.R",
+    "sha256": "2a9ea42a5bdeea17bfc6e624f379ff6e3cf623a9147cfe37a9ecf4983d97e26e"
+  },
+  "ProteoKnight_E3/model.py": {
+    "archive": "e5_preflight_v1.zip",
+    "member": "ProteoKnight_E3/model.py",
+    "sha256": "189457a95b48ab1b97e0bb9ba8d819c56efbd19650eb95d745b6a01c777f9097"
+  },
+  "ProteoKnight_E4/README.md": {
+    "archive": "E4_results_v1.zip",
+    "member": "ProteoKnight_E4/README.md",
+    "sha256": "c8be080903e4209cd444591deba93c629898da281a37d47712e425fd6810eb81"
+  },
+  "ProteoKnight_E4/control_test_hashes.json": {
+    "archive": "E4_results_v1.zip",
+    "member": "ProteoKnight_E4/control_test_hashes.json",
+    "sha256": "2a575340f4ac7a9482d1d795007fb419d87d947eda9e673d07ddfbcf8887c98b"
+  },
+  "ProteoKnight_E4/e4.py": {
+    "archive": "E4_results_v1.zip",
+    "member": "ProteoKnight_E4/e4.py",
+    "sha256": "a64c5ce27a46af0ccf77653723a89dab6a87da196dc5e63f9922dd16747e3d8f"
+  },
+  "ProteoKnight_E5/preflight.py": {
+    "archive": "e5_preflight_v1.zip",
+    "member": "ProteoKnight_E5/preflight.py",
+    "sha256": "82e7c70115f6fbd3925eef3e2aac939771a85f0d473bc7e60f98c8a61451ea2b"
+  },
+  "ProteoKnight_E5_execution/e5.py": {
+    "archive": "e5_run_v1_results.zip",
+    "member": "ProteoKnight_E5_execution/e5.py",
+    "sha256": "943f083ce0fa7386b841acaa7f99d73db8d1d38e4f59fa69b2140582b8f89d44"
+  },
+  "ProteoKnight_E5_execution/README.md": {
+    "archive": "e5_run_v1_results.zip",
+    "member": "ProteoKnight_E5_execution/README.md",
+    "sha256": "73ccb866d269f39dec7b3cd5945570d8348e043b1e58284c7ce8068d220342e1"
+  },
+  "ProteoKnight_E6/README.md": {
+    "archive": "E6_results_v1.zip",
+    "member": "ProteoKnight_E6/README.md",
+    "sha256": "362c6f533996807616744e3e4a7752a6267d7027bb4f4dd40a0cddb2a49747fc"
+  },
+  "ProteoKnight_E6/e6.py": {
+    "archive": "E6_results_v1.zip",
+    "member": "ProteoKnight_E6/e6.py",
+    "sha256": "44f8a696f0cffa6e45250923d5e97db93296c3f0548befe6fffadccc55343ec3"
+  },
+  "ProteoKnight_E6/self_test.py": {
+    "archive": "E6_results_v1.zip",
+    "member": "ProteoKnight_E6/self_test.py",
+    "sha256": "ed172d07f6b2ec21d7be07bf31e9ce0508294ae8e601e7ccc41a05d9bfc5237e"
+  },
+  "ProteoKnight_E7/source_hashes.json": {
+    "archive": "E7_results_v1.zip",
+    "member": "ProteoKnight_E7/source_hashes.json",
+    "sha256": "800532bcaa8526d9e65968d594d4fe02734bcce1981fb387e399341b286b7fc0"
+  },
+  "ProteoKnight_E7/README.md": {
+    "archive": "E7_results_v1.zip",
+    "member": "ProteoKnight_E7/README.md",
+    "sha256": "7c021116aded109bdd9c2bbeb83a6caddfdc8b6210ba2fa858ad2493709f4288"
+  },
+  "ProteoKnight_E7/e7.py": {
+    "archive": "E7_results_v1.zip",
+    "member": "ProteoKnight_E7/e7.py",
+    "sha256": "ac486484ef2db7b4ef90f2cbfbb069e205f6b480340b64949bd18670113f9332"
+  },
+  "ProteoKnight_E1/e1_balanced.py": {
+    "archive": "E1_final_results.zip",
+    "member": "frozen/pipeline.py",
+    "sha256": "c55ea8d18c55692f2c79c234fc64aadf67ab01a872e4ffe30e67f0c43e0f39cc"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "allocation_objective": "equal-weight class-wise record, distinct-sequence and group counts; squared deviations divided by ratio * total^2",
+  "ambiguity_policy": "quarantine conflicting labels; retain distinct accessions with same sequence/label; group all valid raw sequences including excluded records; skip XBZJ for extra equivalence grouping",
+  "bidirectional_coverage": 0.8,
+  "cluster_mode": 1,
+  "cluster_sensitivity": 7.5,
+  "cluster_workflow": "single-step",
+  "encoder_equivalence_unions": 0,
+  "evalue": 1000,
+  "identity": 0.7,
+  "max_seqs": 10000,
+  "mmseqs_version": "9cb844daadc42d3d260e4dbdc38bd83fb671af4a",
+  "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+  "ratios": {
+    "test": 0.15,
+    "train": 0.7,
+    "validation": 0.15
+  },
+  "reused_verified_groups_from": "/home/slowpoke/Desktop/proteoknight/e1_run_v2",
+  "search_sensitivity": 7.5,
+  "seed": 42,
+  "split_memory_limit": "16G",
+  "threads": 12
+}

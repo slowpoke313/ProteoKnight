@@ -1,0 +1,452 @@
+[
+  {
+    "run": "binary_dey_inferred_ordinary_42",
+    "task": "binary",
+    "method": "dey_inferred",
+    "seed": 42,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "binary_dey_inferred_ordinary_43",
+    "task": "binary",
+    "method": "dey_inferred",
+    "seed": 43,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "binary_dey_inferred_ordinary_44",
+    "task": "binary",
+    "method": "dey_inferred",
+    "seed": 44,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "binary_dey_ordinary_42",
+    "task": "binary",
+    "method": "dey",
+    "seed": 42,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "binary_dey_ordinary_43",
+    "task": "binary",
+    "method": "dey",
+    "seed": 43,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "binary_dey_ordinary_44",
+    "task": "binary",
+    "method": "dey",
+    "seed": 44,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "binary_fcgr_ordinary_42",
+    "task": "binary",
+    "method": "fcgr",
+    "seed": 42,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "binary_fcgr_ordinary_43",
+    "task": "binary",
+    "method": "fcgr",
+    "seed": 43,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "binary_fcgr_ordinary_44",
+    "task": "binary",
+    "method": "fcgr",
+    "seed": 44,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "binary_kmer_ordinary_42",
+    "task": "binary",
+    "method": "kmer",
+    "seed": 42,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "binary_knight_ordinary_42",
+    "task": "binary",
+    "method": "knight",
+    "seed": 42,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "binary_knight_ordinary_43",
+    "task": "binary",
+    "method": "knight",
+    "seed": 43,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "binary_knight_ordinary_44",
+    "task": "binary",
+    "method": "knight",
+    "seed": 44,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "binary_onehot_ordinary_42",
+    "task": "binary",
+    "method": "onehot",
+    "seed": 42,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "binary_onehot_ordinary_43",
+    "task": "binary",
+    "method": "onehot",
+    "seed": 43,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "binary_onehot_ordinary_44",
+    "task": "binary",
+    "method": "onehot",
+    "seed": 44,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "multi_dey_inferred_ordinary_42",
+    "task": "multi",
+    "method": "dey_inferred",
+    "seed": 42,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "multi_dey_inferred_ordinary_43",
+    "task": "multi",
+    "method": "dey_inferred",
+    "seed": 43,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "multi_dey_inferred_ordinary_44",
+    "task": "multi",
+    "method": "dey_inferred",
+    "seed": 44,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "multi_dey_ordinary_42",
+    "task": "multi",
+    "method": "dey",
+    "seed": 42,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "multi_dey_ordinary_43",
+    "task": "multi",
+    "method": "dey",
+    "seed": 43,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "multi_dey_ordinary_44",
+    "task": "multi",
+    "method": "dey",
+    "seed": 44,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "multi_dey_weighted_42",
+    "task": "multi",
+    "method": "dey",
+    "seed": 42,
+    "weighted": true,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "multi_dey_weighted_43",
+    "task": "multi",
+    "method": "dey",
+    "seed": 43,
+    "weighted": true,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "multi_dey_weighted_44",
+    "task": "multi",
+    "method": "dey",
+    "seed": 44,
+    "weighted": true,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "multi_fcgr_ordinary_42",
+    "task": "multi",
+    "method": "fcgr",
+    "seed": 42,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "multi_fcgr_ordinary_43",
+    "task": "multi",
+    "method": "fcgr",
+    "seed": 43,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "multi_fcgr_ordinary_44",
+    "task": "multi",
+    "method": "fcgr",
+    "seed": 44,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "multi_fcgr_weighted_42",
+    "task": "multi",
+    "method": "fcgr",
+    "seed": 42,
+    "weighted": true,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "multi_fcgr_weighted_43",
+    "task": "multi",
+    "method": "fcgr",
+    "seed": 43,
+    "weighted": true,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "multi_fcgr_weighted_44",
+    "task": "multi",
+    "method": "fcgr",
+    "seed": 44,
+    "weighted": true,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "multi_kmer_ordinary_42",
+    "task": "multi",
+    "method": "kmer",
+    "seed": 42,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "multi_kmer_weighted_42",
+    "task": "multi",
+    "method": "kmer",
+    "seed": 42,
+    "weighted": true,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "multi_knight_ordinary_42",
+    "task": "multi",
+    "method": "knight",
+    "seed": 42,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "multi_knight_ordinary_43",
+    "task": "multi",
+    "method": "knight",
+    "seed": 43,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "multi_knight_ordinary_44",
+    "task": "multi",
+    "method": "knight",
+    "seed": 44,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "multi_knight_weighted_42",
+    "task": "multi",
+    "method": "knight",
+    "seed": 42,
+    "weighted": true,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "multi_knight_weighted_43",
+    "task": "multi",
+    "method": "knight",
+    "seed": 43,
+    "weighted": true,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "multi_knight_weighted_44",
+    "task": "multi",
+    "method": "knight",
+    "seed": 44,
+    "weighted": true,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "multi_onehot_ordinary_42",
+    "task": "multi",
+    "method": "onehot",
+    "seed": 42,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "multi_onehot_ordinary_43",
+    "task": "multi",
+    "method": "onehot",
+    "seed": 43,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "multi_onehot_ordinary_44",
+    "task": "multi",
+    "method": "onehot",
+    "seed": 44,
+    "weighted": false,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "multi_onehot_weighted_42",
+    "task": "multi",
+    "method": "onehot",
+    "seed": 42,
+    "weighted": true,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "multi_onehot_weighted_43",
+    "task": "multi",
+    "method": "onehot",
+    "seed": 43,
+    "weighted": true,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  },
+  {
+    "run": "multi_onehot_weighted_44",
+    "task": "multi",
+    "method": "onehot",
+    "seed": 44,
+    "weighted": true,
+    "epochs": 25,
+    "batch": 32,
+    "workers": 16
+  }
+]

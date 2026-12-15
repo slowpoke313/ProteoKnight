@@ -1,0 +1,5 @@
+-r requirements-cpu.txt
+scikit-learn==1.10.0
+scipy==1.18.1
+joblib==1.6.0
+biopython==1.88

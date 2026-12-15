@@ -1,0 +1,14 @@
+{
+  "e6_thresholds": {
+    "deterministic": 0.7813306450843811,
+    "mcd": 0.7803983128070832
+  },
+  "notes": [
+    "No regression, no model selection, no retuning, no new inference",
+    "Intervals are descriptive, unadjusted and conditional on one fitted checkpoint",
+    "Geometry correlations are not causal; E2 sample restricted to canonical length>=40, not pooled with E7",
+    "Crude contrasts are descriptive without CI; standardized weights use pooled training distribution",
+    "NA indicates undefined or suppressed interval, never zero"
+  ],
+  "elapsed_seconds": 3.763739728979999
+}

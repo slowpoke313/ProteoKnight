@@ -1,0 +1,44 @@
+{
+  "binary_knight_ordinary_42": {
+    "metrics.json": "7b157073ff34e1a48b179cae323064b03ab423f4d92cdc53dd9734dc27749cc0",
+    "predictions.tsv": "00a8be036a8acef5cabf11e41362726ce222b689146bea4f368e0ca1a5b2fa05",
+    "checkpoint.json": "a77cdc6b5d32fc4f0b0324be24e9fa3ec65d872455b31c1de56d115021b4de9e",
+    "config.json": "c8154d491359f560a60b0e6b6cd1eb949a7b669ff58098acbc1e1775e369cdd2",
+    "complete.json": "6185bde4b27c7cad9c457721839b2d403f566c8c6cef883b15987a2ecba73981"
+  },
+  "binary_knight_ordinary_43": {
+    "metrics.json": "24ba88cbd0f1fd6609e38f3f1058bb845f1e370693f24ac8c157d82caf06a1d1",
+    "predictions.tsv": "d7e13b64dd86f900b64d265b1abb279e927f0ea410b1246585528cf6bd900e2a",
+    "checkpoint.json": "d5f6878fefba23ec292600fe9064f35980206f0d49d9e5acda66ca16e8a103d3",
+    "config.json": "7d921bc6fa99a1fc9542336d265c06221fbbf20e1645fc8ba2894d5cbbeec5b0",
+    "complete.json": "6185bde4b27c7cad9c457721839b2d403f566c8c6cef883b15987a2ecba73981"
+  },
+  "binary_knight_ordinary_44": {
+    "metrics.json": "c9fe2bd8601aebe07d1de8cf0e0f0b1eac6aab565bd5fccc1a9b2161e329f9ac",
+    "predictions.tsv": "d55ee2a1ae54ff26b1704ad2f5ece352d17e703862ec7ef1920f4deec9c53bbf",
+    "checkpoint.json": "fb9fca07780ac25818f7e30090e59ca381a0048450f1a7e6a1b406c8d3f05bac",
+    "config.json": "bff0fb7146ef313b60795b4b0e42f8ad32f0085274f7ccd8d325ddcdf829cd00",
+    "complete.json": "6185bde4b27c7cad9c457721839b2d403f566c8c6cef883b15987a2ecba73981"
+  },
+  "multi_knight_ordinary_42": {
+    "metrics.json": "442f748bfc75682882a3f60c44fde3799a8bac1b1f0b6d9843988562c399a3c0",
+    "predictions.tsv": "a6e95e05fe1c518f440c9469cf64bf483d60267f2818fd7a2af693a8119632a4",
+    "checkpoint.json": "0d371f71fb6d699b4c215e88e8023af826d03dee5b23c9f0c3cc045d2b05b189",
+    "config.json": "c17e43d072668cf7c21ac1c3c04488344f32e4dbfe0a04b2fcdbb40190ca04ae",
+    "complete.json": "c0fa8c69b73b7d79f0ec661209ab124bdbe8eded0b35d510b424fba253d58a78"
+  },
+  "multi_knight_ordinary_43": {
+    "metrics.json": "9cc3fdf62669e86e2011d3e285a40b114318d43b337dccc8a41db61b4ccab4fc",
+    "predictions.tsv": "ba4ddbc328a79688534003dee757f5bb3f28779e4bfc81ab416b01fcdc590489",
+    "checkpoint.json": "84629a0636e8edf9788c53890a91f40167647d4cb79260173b02ed0b2a36d793",
+    "config.json": "a8d80311aa2a29a97ddc34d2493020a9457eb890a5c6a5600437ad32c007bc50",
+    "complete.json": "c0fa8c69b73b7d79f0ec661209ab124bdbe8eded0b35d510b424fba253d58a78"
+  },
+  "multi_knight_ordinary_44": {
+    "metrics.json": "0745159ac609d0e4b6baf58cae18dab3be2de6d3f5dfce03178b9f16c54be808",
+    "predictions.tsv": "103ac3e8222ccd78ac1840bb11996cd67d3f8b57109deb3da858778aa9831b9b",
+    "checkpoint.json": "e395a5d4f89c4dd2a57026fe1e33159304b7fd93210f6ce946f29311f82dd53c",
+    "config.json": "d06885fd5b7173683ed3052311932f43df3efe98797dd43a9cf4afdf5326a3be",
+    "complete.json": "c0fa8c69b73b7d79f0ec661209ab124bdbe8eded0b35d510b424fba253d58a78"
+  }
+}

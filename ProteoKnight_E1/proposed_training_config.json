@@ -1,0 +1,160 @@
+{
+  "status": "proposed for new runs; not proof of historical settings; review before E3",
+  "encoder": {
+    "width": 640,
+    "height": 640,
+    "radius": 15,
+    "point_size": 2,
+    "amino_acid_order": "ACDEFGHIKLMNPQRSTVWY",
+    "uniform_angle_degrees": 18,
+    "palette_rgb": {
+      "A": [
+        255,
+        0,
+        0
+      ],
+      "C": [
+        255,
+        255,
+        0
+      ],
+      "D": [
+        0,
+        234,
+        255
+      ],
+      "E": [
+        170,
+        0,
+        255
+      ],
+      "F": [
+        255,
+        127,
+        0
+      ],
+      "G": [
+        191,
+        255,
+        0
+      ],
+      "H": [
+        0,
+        149,
+        255
+      ],
+      "I": [
+        255,
+        0,
+        170
+      ],
+      "K": [
+        237,
+        185,
+        185
+      ],
+      "L": [
+        185,
+        215,
+        237
+      ],
+      "M": [
+        231,
+        233,
+        185
+      ],
+      "N": [
+        220,
+        185,
+        237
+      ],
+      "P": [
+        185,
+        237,
+        224
+      ],
+      "Q": [
+        143,
+        35,
+        35
+      ],
+      "R": [
+        35,
+        98,
+        143
+      ],
+      "S": [
+        143,
+        106,
+        35
+      ],
+      "T": [
+        107,
+        35,
+        143
+      ],
+      "V": [
+        115,
+        115,
+        155
+      ],
+      "W": [
+        204,
+        204,
+        204
+      ],
+      "Y": [
+        0,
+        64,
+        255
+      ]
+    },
+    "skip_symbols": "XBZJ",
+    "background": "black",
+    "coordinate_rounding": "int truncation toward zero per displacement",
+    "y_direction": "subtract sine displacement",
+    "boundary": "reset to center when x<=0 or x>=width or y<=0 or y>=height",
+    "image_format": "RGB PNG"
+  },
+  "training_proposal": {
+    "backbone": "torchvision GoogLeNet",
+    "weights": "IMAGENET1K_V1 (confirm installed version)",
+    "aux_logits": false,
+    "dropout": 0.2,
+    "input_size": [
+      224,
+      224
+    ],
+    "resize_interpolation": "bilinear",
+    "normalization_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "normalization_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "batch_size": 32,
+    "epochs": 25,
+    "optimizer": "Adam",
+    "learning_rate": 0.0001,
+    "loss": "CrossEntropyLoss",
+    "binary_logits": 2,
+    "multiclass_logits": 8,
+    "seed": 42,
+    "selection": "validation macro F1; test only after selection",
+    "note": "Dropout and auxiliary-logit choices are new explicit settings; E3 may predeclare further changes before training."
+  },
+  "historical_uncertainty": {
+    "canvas": "source 640; manuscript 512",
+    "valine": "source [115,115,155]; manuscript [115,237,155]",
+    "lr": "notebooks 0.0001; manuscript 0.001",
+    "loss": "notebooks CE; manuscript BCE",
+    "seed": "not recovered",
+    "split": "per-class random 70/30; membership unavailable",
+    "dropout": "historical exact setup unverified",
+    "checkpoint": "archived but training provenance not verified"
+  }
+}

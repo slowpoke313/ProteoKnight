@@ -1,0 +1,288 @@
+{
+  "task": "binary",
+  "model_config": {
+    "class_name": "Model",
+    "config": {
+      "layers": [
+        {
+          "class_name": "InputLayer",
+          "config": {
+            "dtype": "float32",
+            "batch_input_shape": [
+              null,
+              2000,
+              20
+            ],
+            "name": "input_1",
+            "sparse": false
+          },
+          "inbound_nodes": [],
+          "name": "input_1"
+        },
+        {
+          "class_name": "Conv1D",
+          "config": {
+            "kernel_constraint": null,
+            "kernel_initializer": {
+              "class_name": "VarianceScaling",
+              "config": {
+                "distribution": "uniform",
+                "scale": 1.0,
+                "seed": null,
+                "mode": "fan_avg"
+              }
+            },
+            "name": "conv1d_1",
+            "bias_regularizer": null,
+            "bias_constraint": null,
+            "activation": "relu",
+            "trainable": true,
+            "padding": "same",
+            "strides": [
+              1
+            ],
+            "dilation_rate": [
+              1
+            ],
+            "kernel_regularizer": null,
+            "filters": 700,
+            "bias_initializer": {
+              "class_name": "Zeros",
+              "config": {}
+            },
+            "use_bias": true,
+            "activity_regularizer": null,
+            "kernel_size": [
+              9
+            ]
+          },
+          "inbound_nodes": [
+            [
+              [
+                "input_1",
+                0,
+                0,
+                {}
+              ]
+            ]
+          ],
+          "name": "conv1d_1"
+        },
+        {
+          "class_name": "GlobalMaxPooling1D",
+          "config": {
+            "trainable": true,
+            "name": "global_max_pooling1d_1"
+          },
+          "inbound_nodes": [
+            [
+              [
+                "conv1d_1",
+                0,
+                0,
+                {}
+              ]
+            ]
+          ],
+          "name": "global_max_pooling1d_1"
+        },
+        {
+          "class_name": "BatchNormalization",
+          "config": {
+            "beta_constraint": null,
+            "gamma_initializer": {
+              "class_name": "Ones",
+              "config": {}
+            },
+            "moving_mean_initializer": {
+              "class_name": "Zeros",
+              "config": {}
+            },
+            "name": "batch_normalization_1",
+            "epsilon": 0.001,
+            "trainable": true,
+            "moving_variance_initializer": {
+              "class_name": "Ones",
+              "config": {}
+            },
+            "beta_initializer": {
+              "class_name": "Zeros",
+              "config": {}
+            },
+            "scale": true,
+            "axis": -1,
+            "gamma_constraint": null,
+            "gamma_regularizer": null,
+            "beta_regularizer": null,
+            "momentum": 0.99,
+            "center": true
+          },
+          "inbound_nodes": [
+            [
+              [
+                "global_max_pooling1d_1",
+                0,
+                0,
+                {}
+              ]
+            ]
+          ],
+          "name": "batch_normalization_1"
+        },
+        {
+          "class_name": "Dropout",
+          "config": {
+            "rate": 0.55,
+            "trainable": true,
+            "name": "dropout_1"
+          },
+          "inbound_nodes": [
+            [
+              [
+                "batch_normalization_1",
+                0,
+                0,
+                {}
+              ]
+            ]
+          ],
+          "name": "dropout_1"
+        },
+        {
+          "class_name": "Dense",
+          "config": {
+            "kernel_initializer": {
+              "class_name": "VarianceScaling",
+              "config": {
+                "distribution": "uniform",
+                "scale": 1.0,
+                "seed": null,
+                "mode": "fan_avg"
+              }
+            },
+            "name": "dense_1",
+            "kernel_constraint": null,
+            "bias_regularizer": null,
+            "bias_constraint": null,
+            "activation": "relu",
+            "trainable": true,
+            "kernel_regularizer": null,
+            "bias_initializer": {
+              "class_name": "Zeros",
+              "config": {}
+            },
+            "units": 700,
+            "use_bias": true,
+            "activity_regularizer": null
+          },
+          "inbound_nodes": [
+            [
+              [
+                "dropout_1",
+                0,
+                0,
+                {}
+              ]
+            ]
+          ],
+          "name": "dense_1"
+        },
+        {
+          "class_name": "Dropout",
+          "config": {
+            "rate": 0.55,
+            "trainable": true,
+            "name": "dropout_2"
+          },
+          "inbound_nodes": [
+            [
+              [
+                "dense_1",
+                0,
+                0,
+                {}
+              ]
+            ]
+          ],
+          "name": "dropout_2"
+        },
+        {
+          "class_name": "Dense",
+          "config": {
+            "kernel_initializer": {
+              "class_name": "VarianceScaling",
+              "config": {
+                "distribution": "uniform",
+                "scale": 1.0,
+                "seed": null,
+                "mode": "fan_avg"
+              }
+            },
+            "name": "dense_2",
+            "kernel_constraint": null,
+            "bias_regularizer": null,
+            "bias_constraint": null,
+            "activation": "sigmoid",
+            "trainable": true,
+            "kernel_regularizer": null,
+            "bias_initializer": {
+              "class_name": "Zeros",
+              "config": {}
+            },
+            "units": 1,
+            "use_bias": true,
+            "activity_regularizer": null
+          },
+          "inbound_nodes": [
+            [
+              [
+                "dropout_2",
+                0,
+                0,
+                {}
+              ]
+            ]
+          ],
+          "name": "dense_2"
+        }
+      ],
+      "input_layers": [
+        [
+          "input_1",
+          0,
+          0
+        ]
+      ],
+      "output_layers": [
+        [
+          "dense_2",
+          0,
+          0
+        ]
+      ],
+      "name": "model_1"
+    }
+  },
+  "training_config": {
+    "metrics": [
+      "accuracy"
+    ],
+    "loss": "binary_crossentropy",
+    "optimizer_config": {
+      "class_name": "Adam",
+      "config": {
+        "beta_1": 0.8999999761581421,
+        "epsilon": 1e-08,
+        "beta_2": 0.9990000128746033,
+        "lr": 0.0010000000474974513,
+        "decay": 0.0
+      }
+    },
+    "loss_weights": null,
+    "sample_weight_mode": null
+  },
+  "keras_version": "2.0.8",
+  "backend": "tensorflow",
+  "size_bytes": 7475368,
+  "sha256": "174ff7c71a9e033f8683302568adb1f0a1b33c4d7c4fce8c4517330aaa77ec71"
+}

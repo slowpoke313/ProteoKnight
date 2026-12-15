@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, cite this release and the associated ProteoKnight manuscript; verify final paper metadata with the authors."
+title: "ProteoKnight: Protein representation, classification and uncertainty analysis"
+type: software
+version: 2.1.0rc1
+authors:
+  - given-names: "Md. Ishrak"
+    family-names: Khan
+  - given-names: "Abir Ahammed"
+    family-names: Bhuiyan
+  - given-names: "Samiha Afaf"
+    family-names: Neha
+  - given-names: "Md. Khalilur"
+    family-names: Rahman
+  - given-names: Jannatun
+    family-names: Noor
